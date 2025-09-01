@@ -1,0 +1,93 @@
+/* === Desktop layout === */
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1b1b1b;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.App-header {
+  text-align: center;
+  font-family: 'Game Over', sans-serif;
+  font-size: 28px;
+  color: #3ea6ff;
+  margin-bottom: 20px;
+}
+
+/* Controls + Grid wrapper */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Controls panel section */
+.controls {
+  width: 300px;
+}
+
+/* Grid area */
+.grid-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+/* === Mobile layout adjustments === */
+@media (max-width: 768px) {
+  .App-header {
+    font-size: 22px;
+    padding: 0 10px;
+  }
+
+  .app-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .controls {
+    width: 100%;
+    max-width: 360px;
+    padding: 0 10px;
+  }
+
+  .grid-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 16px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  .grid-size {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .App-header {
+    font-size: 18px;
+  }
+
+  .controls {
+    padding: 0 6px;
+  }
+
+  .grid-wrapper {
+    transform: scale(0.95);
+    transform-origin: top center;
+  }
+}
