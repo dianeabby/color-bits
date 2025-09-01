@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/color-bits/static/css/main.cdb4957a.css",
+    "main.js": "/color-bits/static/js/main.716edcb6.js",
+    "static/js/453.c90f3859.chunk.js": "/color-bits/static/js/453.c90f3859.chunk.js",
+    "static/media/game_over.ttf": "/color-bits/static/media/game_over.89a3a62eeebaa8a73309.ttf",
+    "static/media/game_over.woff": "/color-bits/static/media/game_over.cafc45291eb9845f35aa.woff",
+    "index.html": "/color-bits/index.html",
+    "main.cdb4957a.css.map": "/color-bits/static/css/main.cdb4957a.css.map",
+    "main.716edcb6.js.map": "/color-bits/static/js/main.716edcb6.js.map",
+    "453.c90f3859.chunk.js.map": "/color-bits/static/js/453.c90f3859.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cdb4957a.css",
+    "static/js/main.716edcb6.js"
+  ]
+}
